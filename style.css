@@ -1,0 +1,258 @@
+/*main page edits*/
+body {
+    /*makes image go all the way to the sides of the page*/
+    margin: 0;
+    background-color: #fff5ea;
+}
+
+/*header start*/
+.button-header {
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+    margin-bottom: 0;
+}
+
+.logo-header {
+    background-color: #6b7310;
+    color: white;
+    width: 100%;
+    height: 250px;
+    padding: 15px;
+    margin-bottom: 0;
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    font-size: 100px;
+    font-family: Fredoka One, cursive;
+    font-weight: bold;
+}
+
+.logo-header img {
+    width: 400px;
+    height: 270px;
+}
+
+h1 {
+    font-size: 30px;
+    margin-top: -30px;
+    margin-bottom: 0;
+    padding: 10px;
+    background-color: #6b7310;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: white;
+    font-family: arial, sans-serif;
+}
+
+.button-header a {
+    color: black;
+    /*gets rid of typical white underline of nav*/
+    text-decoration: none;
+    font-family: arial, sans-serif;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+.blank-line {
+    height: 20px;
+    background-color: #cfb616;
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 0px;
+}
+
+/*header end*/
+
+/*bear track start*/
+.track-button-header {
+    display: flex;
+    justify-content: center;
+    margin-top: 0px;
+    padding: 20px;
+    gap: 20px;
+    position: relative;
+    z-index: 1;
+}
+
+h4 {
+    font-size: 30px;
+    margin-top: 10px;
+    margin-right: 70px;
+    margin-bottom: -90px;
+    padding: 10px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: black;
+    font-family: arial, sans-serif;
+}
+
+.bear-map {
+    width: 75vw;
+    margin: -10px auto 20px;
+}
+
+.bear-map img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 2.24 / 1;
+    object-fit: cover;
+}
+
+.bear-map-text {
+    color: white;
+    font-family: fredoka one, cursive;
+}
+
+.bear-map-below {
+    display: none;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 100px;
+    background-color: #b35a34;
+    border-radius: 10px;
+    padding: 10px;
+}
+
+.bear-map-below.visible {
+    display: flex;
+}
+
+.bear-map-below img {
+    width: 400px;
+}
+
+/*bear track end*/
+
+/*our partners start*/
+.flowchart {
+    display: flex;
+    justify-content: center;
+    margin-top: 10px;
+    padding: 20px;
+    background-color: #b35a34;
+    border-radius: 20px;
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+/*our partners end*/
+
+/*about us row*/
+.rep_one,
+.rep_two,
+.rep_three,
+.rep_four,
+.rep_five {
+    display: flex;
+    justify-content: left;
+    margin-top: 100px;
+    margin-left: 200px;
+    gap: 100px;
+}
+
+.rep_one img,
+.rep_two img,
+.rep_three img,
+.rep_four img,
+.rep_five img {
+    width: 200px;
+    margin-left: 50px;
+}
+
+.rep-text {
+    display: column;
+    background-color: #cf7f16;
+    border-radius: 20px;
+    padding: 20px;
+    width: 400px;
+    height: 200px;
+}
+
+.rep_one h2,
+.rep_two h2,
+.rep_three h2,
+.rep_four h2,
+.rep_five h2 {
+    font-size: 20px;
+    font-family: fredoka one, cursive;
+    color: white;
+}
+
+.rep_one p,
+.rep_two p,
+.rep_three p,
+.rep_four p,
+.rep_five p {
+    font-size: 20px;
+    color: white;
+    font-family: arial, sans-serif;
+}
+
+.images {
+    display: flex;
+    gap: 20px;
+}
+
+/*about us row end*/
+
+/*help bears start*/
+.bear_trouble_text,
+.bear_trouble2 text {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+    gap: 100px;
+    padding: 10px;
+}
+
+.bear_trouble_text img,
+.bear_trouble2 text img {
+    width: 400px;
+}
+
+.bear_trouble h3,
+.bear_trouble2 h3 {
+    font-size: 30px;
+    margin-left: 50px;
+}
+
+/*help bears end*/
+
+/*footer start*/
+.footer {
+    margin-top: 100px;
+    background-color: #6b7310;
+    width: 100%;
+    height: 50px;
+    padding: 100px;
+}
+
+.name-text,
+.connect-links {
+    text-align: left;
+    color: white;
+}
+
+.connect-links a {
+    color: white;
+}
+
+.name-text h4,
+.connect-links h6 {
+    margin-top: 40px;
+    font-size: 30px;
+    text-align: left;
+    margin: 0px;
+}
+
+.name-text h5,
+.connect-links p {
+    margin: 0px;
+}
+
+/*footer end*/
