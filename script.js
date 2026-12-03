@@ -3,7 +3,7 @@
 
 const bear1 = {
     code: "ab7fv5",
-    name: "female1",
+    name: "Winnie",
     age: "4 years",
     sex: "Female",
     weight: "145 pounds",
@@ -14,7 +14,7 @@ const bear1 = {
 
 const bear2 = {
     code: "6tzp32",
-    name: "female2",
+    name: "Pudge",
     age: "12 years",
     sex: "Female",
     weight: "210 pounds",
@@ -25,7 +25,7 @@ const bear2 = {
 
 const bear3 = {
     code: "cj148n",
-    name: "male1",
+    name: "Baloo",
     age: "2 years",
     sex: "Male",
     weight: "180 pounds",
@@ -36,7 +36,7 @@ const bear3 = {
 
 const bear4 = {
     code: "3r57sq",
-    name: "Baloo",
+    name: "Chunk",
     age: "8 years",
     sex: "Male",
     weight: "320 pounds",
